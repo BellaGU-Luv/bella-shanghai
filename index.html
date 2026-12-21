@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#0d0c11" />
+    <meta
+      name="description"
+      content="BELLA 上海夜游指南。查看场所实拍、音乐风格和营业时段，按地图规划两站。"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="BELLA · 今晚，我们怎么玩？" />
+    <meta property="og:description" content="先听一首歌，再选上海的两家夜店或酒吧。看营业时间、步行路线，排好今晚的行程。" />
+    <link rel="canonical" href="https://bellagu-luv.github.io/bella-shanghai/" />
+    <meta property="og:url" content="https://bellagu-luv.github.io/bella-shanghai/" />
+    <meta property="og:image" content="https://bellagu-luv.github.io/bella-shanghai/le-soir.jpg" />
+    <title>BELLA · 上海夜游指南</title>
+    <link rel="icon" href="star.svg" />
+    <link rel="preload" as="image" href="le-soir.jpg" />
+    <link rel="stylesheet" href="app.css" />
+    <script src="icons.js" defer></script>
+    <script src="venues.js" defer></script>
+    <script src="streets.js" defer></script>
+    <script src="tracks.js" defer></script>
+    <script src="engine.js" defer></script>
+    <script src="audio.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header id="header"></header>
+    <div id="status" role="status"></div>
+    <main>
+      <section id="hero" class="hero"></section>
+      <div class="layout wrap">
+        <aside id="filters" class="filters"></aside>
+        <section id="results" tabindex="-1"></section>
+        <aside id="night" class="night"></aside>
+      </div>
+    </main>
+    <aside id="player" hidden></aside>
+    <div id="dock" aria-live="polite"></div>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+    <noscript>请开启 JavaScript 以使用 BELLA。 Enable JavaScript to explore BELLA.</noscript>
+  </body>
+</html>
